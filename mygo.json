@@ -1,7 +1,7 @@
 {
   "name": "armoury-crate-fix",
   "identifier": "com.example.armourycratefix",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "out": "build",
   "windows": {
     "displayName": "Ally Toolkit"
